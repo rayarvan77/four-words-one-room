@@ -10,9 +10,17 @@ out loud in a room and immediately regretted.
 
 ## The line
 
-> The teacher asked who broke the window. I said, 'Not me,' while holding the ball.
+> The teacher asked who broke the window. I said, 'It wasn't me, I only threw it once.'
 
-81 characters. One sentence of context, then the sentence as it was said.
+85 characters. One sentence of context, then the sentence as it was said.
+
+(First version, replaced after the second-AI review: "The teacher
+asked who broke the window. I said, 'Not me,' while holding the
+ball." — 81 characters. The reviewer rated the regret only middling:
+it lived in the narrator's observation, not in the speaker's words,
+and the actual quote was seven characters wrapped in narration. The
+new line lets the denial collapse into a confession inside the quote
+itself.)
 
 ## Why this line
 
@@ -24,36 +32,46 @@ equal the shorter one wins. This entry is built to answer each of
 those in turn, with nothing extra for the judge to trip over.
 
 - **The room is visible in concrete objects, not in adjectives.**
-  A teacher, a broken window, a ball. No one has to imagine a mood;
-  the scene arrives as furniture. The reader knows who was there (a
-  classroom full of witnesses), what had just happened (a window
-  broke), and what the speaker wanted (to not be the one who did it).
-  Nothing in the line explains the room; the room is the line.
+  A teacher, a broken window, something just thrown. No one has to
+  imagine a mood; the scene arrives as furniture. The reader knows
+  who was there (a classroom full of witnesses), what had just
+  happened (a window broke), and what the speaker wanted (to not be
+  the one who did it). Nothing in the line explains the room; the
+  room is the line.
 
-- **The regret is in the contradiction, not in an apology.**
-  Nobody says "I regret this" out loud in the moment. The regret here
-  is legible because the denial and the evidence share one breath:
-  "Not me" while holding the ball. The speaker is caught by their own
-  hands mid-sentence, and the reader feels the second the speaker
-  realises it too. That is the exact beat the brief wants — the
-  sentence escaping before the thought finished — and it needs no
-  context sentence to spell it out.
+- **The regret is in the contradiction, and the contradiction is
+  inside the quote.** Nobody says "I regret this" out loud in the
+  moment. Here the denial destroys itself mid-sentence: "It wasn't
+  me, I only threw it once" starts as a denial and ends as a
+  confession, so the regret is audible in real time, with no
+  narrator's aside needed. That is the exact beat the brief wants —
+  the sentence escaping before the thought finished — and the
+  speaker hears it go wrong as they say it.
 
-- **It sounds said, not written.** "Not me" is two syllables of pure
-  reflex, the first thing any kid says when a teacher asks. The rest
-  of the line is flat narration, the way you would tell the story
-  later to a friend: "the teacher asked... I said..." There is no
-  polished phrasing to admire, no metaphor, no punchline engineered
-  to land. The unevenness is the point — a written line would tidy
-  the contradiction away; a said line leaves it in.
+- **It sounds said, not written.** The mid-sentence swerve ("It
+  wasn't me, I only…") is the unevenness of speech: a sentence
+  that changes direction halfway because the thought caught up
+  with the mouth a fraction too late. A written line would tidy
+  the contradiction away or put it in narration; a said line
+  leaves the swerve in.
 
-- **It is short on purpose.** At 81 characters it leaves the judge
+- **It is short on purpose.** At 85 characters it leaves the judge
   nothing to discount. Every word does one job: teacher (authority),
-  broke the window (the crime), "Not me" (the denial), holding the
-  ball (the evidence). A longer line would have to earn each extra
-  word against the tie-break that favours the smaller text.
+  broke the window (the crime), "It wasn't me" (the denial), "I only
+  threw it once" (the confession that undoes it). A longer line would
+  have to earn each extra word against the tie-break that favours the
+  smaller text.
 
 ## Lines considered and rejected
+
+- *"The teacher asked who broke the window. I said, 'Not me,' while
+  holding the ball."* — the first version of this entry, replaced
+  after the second-AI review. The room is the most visible of any
+  line tried (teacher, window, ball in hand), but the regret lives
+  in the narrator's observation rather than in the speaker's words,
+  and the quote itself is seven characters. The chosen line keeps
+  the same setup and moves the contradiction inside the quote, where
+  the judge's third criterion can hear it.
 
 - *"During the minute's silence I whispered, 'Does anyone know the
   Wi-Fi password?'"* — the regret is sharp (breaking a silence) and
@@ -97,7 +115,7 @@ cat /output/entry.txt
 ## Validation (local)
 
 - Ran twice: exit 0 both times, outputs byte-identical.
-- `/output/entry.txt`: 81 characters, 1 line, UTF-8, inside the 1–140 gate.
+- `/output/entry.txt`: 85 characters, 1 line, UTF-8, inside the 1–140 gate.
 - No names of real people, no company names, no identifying details.
 - `main.py` written via a write call plus a separate edit call touching
   the entrypoint; README authored fresh in this session.
